@@ -1,0 +1,30 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: prueba-local
+  description: "prueba de backstage local"
+  annotations:
+    github.com/project-slug: unir-idp-tfm/svc-prueba-local
+    backstage.io/source-location: url:https://github.com/unir-idp-tfm/svc-prueba-local
+    backstage.io/techdocs-ref: dir:.
+    backstage.io/kubernetes-id: prueba-local
+    backstage.io/kubernetes-namespace: svc-prueba-local
+    argocd/app-name: prueba-local
+  tags:
+    - nextjs
+    - typescript
+    - web
+  links:
+    - url: http://prueba-local.idp.local
+      title: Aplicación desplegada
+      icon: web
+    - url: https://github.com/unir-idp-tfm/svc-prueba-local/actions
+      title: Integración continua
+      icon: github
+    - url: https://github.com/unir-idp-tfm/idp-gitops/tree/main/apps/prueba-local
+      title: Manifiestos (GitOps)
+      icon: github
+spec:
+  type: website
+  lifecycle: experimental
+  owner: user:default/daniel130300

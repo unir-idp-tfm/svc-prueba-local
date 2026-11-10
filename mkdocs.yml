@@ -1,0 +1,12 @@
+site_name: prueba-local
+site_description: "prueba de backstage local"
+repo_url: https://github.com/unir-idp-tfm/svc-prueba-local
+edit_uri: edit/main/docs/
+
+nav:
+  - Inicio: index.md
+  - Desarrollo: desarrollo.md
+  - Despliegue: despliegue.md
+
+plugins:
+  - techdocs-core
